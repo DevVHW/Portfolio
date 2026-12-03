@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0d1a0e"/>
+  <rect x="24" y="24" width="352" height="252" rx="14" fill="#0a0a0a" stroke="#133816" stroke-width="2"/>
+  <circle cx="48" cy="48" r="5" fill="#ff5f56"/>
+  <circle cx="66" cy="48" r="5" fill="#ffbd2e"/>
+  <circle cx="84" cy="48" r="5" fill="#27c93f"/>
+  <text x="48" y="90" font-family="Menlo, Consolas, monospace" font-size="15" fill="#00ff2a">GET  /tasks         200 OK</text>
+  <text x="48" y="118" font-family="Menlo, Consolas, monospace" font-size="15" fill="#5bd1ff">POST /tasks         201 Created</text>
+  <text x="48" y="146" font-family="Menlo, Consolas, monospace" font-size="15" fill="#ffbd2e">PATCH /tasks/:id/done  200 OK</text>
+  <text x="48" y="174" font-family="Menlo, Consolas, monospace" font-size="15" fill="#ff8080">DELETE /tasks/:id    204 No Content</text>
+  <text x="48" y="212" font-family="Menlo, Consolas, monospace" font-size="13" fill="#6b7a6c">$ npm test</text>
+  <text x="48" y="232" font-family="Menlo, Consolas, monospace" font-size="13" fill="#00ff2a">✓ 18 passing  · coverage 94%</text>
+  <text x="48" y="254" font-family="Menlo, Consolas, monospace" font-size="13" fill="#6b7a6c">CI/CD: lint → test → docker build → deploy</text>
+</svg>

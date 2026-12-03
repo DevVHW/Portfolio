@@ -52,9 +52,9 @@ window.addEventListener('resize', () => {
 
 window.addEventListener('scroll', () => {
     if (window.scrollY >= 200) {
-        header.style.background = '#191919'
+        header.classList.add('scrolled')
     } else {
-        header.style.background = 'transparent'
+        header.classList.remove('scrolled')
     }
 
 })
