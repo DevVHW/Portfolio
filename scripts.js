@@ -30,13 +30,17 @@ function atualizarHeader() {
 window.addEventListener('scroll', atualizarHeader, { passive: true });
 atualizarHeader();
 
-// Brilho do hero acompanha o mouse
+// Brilho do hero acompanha o mouse.
+// A posição é calculada em relação ao próprio brilho (que ocupa a largura toda da tela),
+// assim o centro da luz fica exatamente embaixo do cursor.
 const hero = document.querySelector('.hero');
-hero.addEventListener('pointermove', (e) => {
-    const r = hero.getBoundingClientRect();
-    hero.style.setProperty('--mx', `${e.clientX - r.left}px`);
-    hero.style.setProperty('--my', `${e.clientY - r.top}px`);
-});
+const brilho = document.querySelector('.hero-brilho');
+window.addEventListener('pointermove', (e) => {
+    const r = brilho.getBoundingClientRect();
+    if (e.clientY > r.bottom) return; // mouse abaixo do hero: deixa a luz onde está
+    brilho.style.setProperty('--mx', `${e.clientX - r.left}px`);
+    brilho.style.setProperty('--my', `${e.clientY - r.top}px`);
+}, { passive: true });
 
 // ---------------------------------------------------------- Cursores
 
