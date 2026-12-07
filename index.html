@@ -1,120 +1,106 @@
 <!DOCTYPE html>
-    <html lang="pt-BR">
+<html lang="pt-BR">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <meta name="description"
-            content="Portfólio de Victhor Hugo, engenheiro de software full-stack com experiência em Node.js, JavaScript, Java, React e APIs REST. Veja projetos, currículo e contato.">
-        <meta name="author" content="Victhor Hugo">
+    <meta name="description"
+        content="Portfólio de Victhor Hugo, engenheiro de software full-stack com experiência em Node.js, JavaScript, Java, React e APIs REST. Veja projetos, currículo e contato.">
+    <meta name="author" content="Victhor Hugo">
 
-        <meta property="og:title" content="Victhor Hugo - Engenheiro de Software">
-        <meta property="og:description"
-            content="Portfólio de Victhor Hugo, engenheiro de software full-stack com experiência em Node.js, JavaScript, Java, React e APIs REST.">
-        <meta property="og:image" content="./img/img1.jpg">
-        <meta property="og:type" content="website">
+    <meta property="og:title" content="Victhor Hugo - Engenheiro de Software">
+    <meta property="og:description"
+        content="Portfólio de Victhor Hugo, engenheiro de software full-stack com experiência em Node.js, JavaScript, Java, React e APIs REST.">
+    <meta property="og:image" content="./img/img1.jpg">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0a0f1a">
 
-        <link rel="icon" type="image/svg+xml" href="./img/favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="./img/favicon.svg">
 
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
-            integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
-            crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Marca que o JS está ativo: só assim os blocos começam escondidos para os cursores montarem -->
+    <script>document.documentElement.classList.add('js');</script>
 
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
 
-        <link rel="stylesheet" href="styles.css">
-        <title>Portfólio - Victhor Hugo</title>
-    </head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+        integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <body>
-        <!-- Header -->
-        <section id="header">
-            <a class="header-title" href="/">
-                <h1>
-                    vhw.dev
-                </h1>
-            </a>
+    <link rel="stylesheet" href="styles.css">
+    <title>Portfólio - Victhor Hugo</title>
+</head>
 
+<body>
+    <a class="pular-conteudo" href="#about">Ir para o conteúdo</a>
 
-            <nav class="navbar">
-                <button class="menu-hamburguer"></button>
+    <!-- Camada onde os cursores e as caixas de seleção são desenhados -->
+    <div class="camada-cursores" aria-hidden="true"></div>
 
-                <ul class="navbar-links">
-                    <li><a href="#person">Home</a></li>
-                    <li><a href="#about">Sobre</a></li>
-                    <li><a href="#projects">Projetos</a></li>
-                    <li><a href="#contacts">Contatos</a></li>
-                </ul>
-            </nav>
+    <!-- Header -->
+    <header id="header">
+        <a class="logo" href="/">
+            <span class="logo-seta">▸</span>vhw.dev
+        </a>
 
-        </section>
-        <!-- End Header -->
+        <nav class="navbar" aria-label="Navegação principal">
+            <button class="menu-hamburguer" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
 
+            <ul class="navbar-links">
+                <li><a href="#person">Home</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contacts">Contatos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- End Header -->
+
+    <main>
         <!-- Person -->
-        <section id="person">
-            <div class="person-content">
-                <div class="person-name">
-                    <h1>Olá, <span></span></h1>
-                    <h1>Meu nome é <span></span></h1>
-                    <h1>Victhor Hugo <span></span></h1>
-                </div>
+        <section id="person" class="hero">
+            <div class="hero-brilho" aria-hidden="true"></div>
 
-                <div class="stacks-content">
-                    <h3>Tecnologias :</h3>
+            <div class="hero-conteudo">
+                <p class="kicker" data-b="text">Olá, meu nome é</p>
+                <h1 class="hero-nome" data-b="text">Victhor Hugo</h1>
 
+                <div class="stacks-content" data-b="group">
+                    <h3 class="rotulo" data-b="text">Tecnologias :</h3>
 
                     <ul class="stacks">
-                        <li>
-                            <div data="HTML">
-                                <img src="./img/html.svg" alt="html-icon">
-                            </div>
-                        </li>
-
-                        <li>
-                            <div data="CSS">
-                                <img src="./img/css.svg" alt="css-icon">
-                            </div>
-                        </li>
-
-                        <li>
-                            <div data="JS">
-                                <img src="./img/js.svg" alt="js-icon">
-                            </div>
-                        </li>
-
-                        <li>
-                            <div data="REACT">
-                                <img src="./img/react.svg" alt="react-icon">
-                            </div>
-                        </li>
-
-                        <li>
-                            <div data="NODE.JS">
-                                <img src="./img/node.svg" alt="node-icon">
-                            </div>
-                        </li>
+                        <li data-b="media"><img src="./img/html.svg" alt="html-icon"><span>HTML</span></li>
+                        <li data-b="media"><img src="./img/css.svg" alt="css-icon"><span>CSS</span></li>
+                        <li data-b="media"><img src="./img/js.svg" alt="js-icon"><span>JS</span></li>
+                        <li data-b="media"><img src="./img/react.svg" alt="react-icon"><span>REACT</span></li>
+                        <li data-b="media"><img src="./img/node.svg" alt="node-icon"><span>NODE.JS</span></li>
                     </ul>
-
-
                 </div>
             </div>
 
-            <div class="person-background">
-                <div class="wrapper-profile-photo">
+            <div class="hero-foto">
+                <div class="moldura-foto" data-b="media">
                     <img class="profile-photo" src="./img/WhatsApp Image 2025-01-06 at 13.05.57.jpeg"
                         alt="foto-victhor">
                 </div>
 
-                <div class="links">
-                    <a href="https://github.com/DevVHW" target="_blank">
-                        <img src="./img/logo-github.svg" alt="icon-github">
+                <div class="links" data-b="group">
+                    <a href="https://github.com/DevVHW" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
                     </a>
-                    <a href="https://www.instagram.com/victhorxz/?next=%2F" target="_blank">
-                        <img src="./img/logo-insta.svg" alt="icon-insta">
+                    <a href="https://www.instagram.com/victhorxz/?next=%2F" target="_blank" rel="noopener"
+                        aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/victhor-hugo-wandersee-734a7030b/" target="_blank">
-                        <img src="./img/logo-linkedin.svg" alt="icon-linkin">
+                    <a href="https://www.linkedin.com/in/victhor-hugo-wandersee-734a7030b/" target="_blank"
+                        rel="noopener" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
                     </a>
                 </div>
             </div>
@@ -122,39 +108,33 @@
         <!-- End Person -->
 
         <!-- About -->
-        <section id="about">
-            <div class="background-about">
-                <div class="img-wrapper">
-                    <img src="./img/img.2.jpg" alt="img2-notebook">
-                </div>
+        <section id="about" class="secao">
+            <div class="secao-cabecalho">
+                <span class="secao-numero">01</span>
+                <h2 data-b="text"><span class="destaque">Engenheiro de</span> Software</h2>
             </div>
 
-            <div class="box-about">
-                <div class="section-subtitle">
-                    <h2>
-                        <p>💻</p>
-                        <p><span>Engenheiro de</span> Software</p>
-                    </h2>
+            <div class="sobre-grid">
+                <div class="sobre-imagem" data-b="media">
+                    <img src="./img/img.2.jpg" alt="img2-notebook">
                 </div>
 
-                <h3>
-                    Atuo com desenvolvimento full-stack, do front-end ao back-end
-                    <p>Node.js, JavaScript, Java, React e APIs REST</p>
-                </h3>
+                <div class="sobre-texto">
+                    <h3 data-b="text">Atuo com desenvolvimento full-stack, do front-end ao back-end</h3>
+                    <p class="sobre-stack" data-b="text">Node.js, JavaScript, Java, React e APIs REST</p>
 
-                <h4>
-                    Sou desenvolvedor apaixonado por transformar ideias em produtos digitais completos. Construo
-                    desde interfaces com HTML, CSS, JavaScript e React até APIs REST com Node.js, Express e Java,
-                    com atenção a testes, segurança e boas práticas de DevOps. Estou sempre buscando aprender e me
-                    atualizar na área de desenvolvimento de software.
-                </h4>
+                    <p data-b="text">
+                        Sou desenvolvedor apaixonado por transformar ideias em produtos digitais completos. Construo
+                        desde interfaces com HTML, CSS, JavaScript e React até APIs REST com Node.js, Express e Java,
+                        com atenção a testes, segurança e boas práticas de DevOps. Estou sempre buscando aprender e me
+                        atualizar na área de desenvolvimento de software.
+                    </p>
 
-                <h4>
-                    Abaixo está o meu <p>currículo</p> para download.
-                </h4>
+                    <p data-b="text">Abaixo está o meu <strong>currículo</strong> para download.</p>
 
-                <div class="button-cta">
-                    <a href="/Victhor Hugo Wandersee Rodrigues Philippe.pdf" download="CV-Victhor-Hugo" aria-label="Baixar curriculo Victhor Hugo">
+                    <a class="botao" data-b="media" href="/Victhor Hugo Wandersee Rodrigues Philippe.pdf"
+                        download="CV-Victhor-Hugo" aria-label="Baixar curriculo Victhor Hugo">
+                        <i class="fa-solid fa-download"></i>
                         Currículo
                     </a>
                 </div>
@@ -163,164 +143,147 @@
         <!-- End about -->
 
         <!-- Projects -->
-        <section id="projects">
-            <div class="projects-title">
-                <h2>PROJETOS 🧩</h2>
+        <section id="projects" class="secao">
+            <div class="secao-cabecalho">
+                <span class="secao-numero">02</span>
+                <h2 data-b="text">Projetos</h2>
             </div>
 
-            <div class="container-projects">
-                <div class="swiper mySwiper">
-                    <!-- wrapper-projects -->
+            <div class="projetos-grid">
+                <article class="card-project" data-b="group">
+                    <a class="image-project" data-b="media" href="https://github.com/DevVHW/taskflow-api"
+                        target="_blank" rel="noopener">
+                        <img src="./img/project-taskflow-api.svg"
+                            alt="Terminal mostrando as rotas e testes da API TaskFlow">
+                    </a>
 
-                    <div class="swiper-wrapper">
+                    <h3 data-b="text">TaskFlow API</h3>
 
-                        <!-- content-project -->
-                        <div class="swiper-slide card-project">
-                            <div class="image-project">
-                                <a href="https://github.com/DevVHW/taskflow-api" target="_blank">
-                                    <img src="./img/project-taskflow-api.svg" alt="Terminal mostrando as rotas e testes da API TaskFlow">
-                                </a>
-                            </div>
+                    <p data-b="text">API REST de gerenciamento de tarefas com Node.js, Express, testes automatizados,
+                        Docker e pipeline CI/CD.</p>
 
-                            <span>TaskFlow API</span>
-
-                            <p>API REST de gerenciamento de tarefas com Node.js, Express, testes automatizados, Docker e pipeline CI/CD.</p>
-
-                            <div class="cta-project">
-                                <a href="https://github.com/DevVHW/taskflow-api" target="_blank">
-                                    Código
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="swiper-slide card-project">
-                            <div class="image-project">
-                                <a href="https://controle-financeiro-80hf.onrender.com" target="_blank">
-                                    <img src="./img/project-financeiro.jpg" alt="Tela de login do app Controle Financeiro">
-                                </a>
-                            </div>
-
-                            <span>Controle Financeiro</span>
-
-                            <p>App de controle financeiro com dashboard, CRUD completo e autenticação segura. Node.js, Express e SQLite.</p>
-
-                            <div class="cta-project">
-                                <a href="https://github.com/DevVHW/financeiro" target="_blank">
-                                    Código
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                                <a href="https://controle-financeiro-80hf.onrender.com" target="_blank">
-                                    Site
-                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="swiper-slide card-project">
-                            <div class="image-project">
-                                <a href="https://rmp-investimentos-nine.vercel.app" target="_blank">
-                                    <img src="./img/project-rmp-investimentos.jpg" alt="Landing page da RMP Investimentos">
-                                </a>
-                            </div>
-
-                            <span>RMP Investimentos</span>
-
-                            <p>Landing page para cliente real do setor de consórcios e investimentos, no ar em produção.</p>
-
-                            <div class="cta-project">
-                                <a href="https://github.com/DevVHW/rmp-investimentos" target="_blank">
-                                    Código
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                                <a href="https://rmp-investimentos-nine.vercel.app" target="_blank">
-                                    Site
-                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="swiper-slide card-project">
-                            <div class="image-project">
-                                <a href="https://projeto-hamburgueria-seven.vercel.app" target="_blank">
-                                    <img src="./img/download.png" alt="Captura de tela do site da Hamburgueria">
-                                </a>
-                            </div>
-
-                            <span>Hamburgueria</span>
-
-                            <p>Site responsivo de hamburgueria com HTML, CSS, JavaScript e Tailwind CSS.</p>
-
-                            <div class="cta-project">
-                                <a href="https://github.com/DevVHW/Projeto-Hamburgueria" target="_blank">
-                                    Código
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                                <a href="https://projeto-hamburgueria-seven.vercel.app" target="_blank">
-                                    Site
-                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                                </a>
-                            </div>
-                        </div>
-
-
+                    <div class="cta-project" data-b="media">
+                        <a href="https://github.com/DevVHW/taskflow-api" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-github"></i>
+                            Código
+                        </a>
                     </div>
+                </article>
 
-                    <div class="swiper-button-next"></div>
-                    <div class="swiper-button-prev"></div>
-                    <div class="swiper-pagination"></div>
+                <article class="card-project" data-b="group">
+                    <a class="image-project" data-b="media" href="https://controle-financeiro-80hf.onrender.com"
+                        target="_blank" rel="noopener">
+                        <img src="./img/project-financeiro.jpg" alt="Tela de login do app Controle Financeiro">
+                    </a>
 
+                    <h3 data-b="text">Controle Financeiro</h3>
 
+                    <p data-b="text">App de controle financeiro com dashboard, CRUD completo e autenticação segura.
+                        Node.js, Express e SQLite.</p>
 
-                </div>
+                    <div class="cta-project" data-b="media">
+                        <a href="https://github.com/DevVHW/financeiro" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-github"></i>
+                            Código
+                        </a>
+                        <a href="https://controle-financeiro-80hf.onrender.com" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            Site
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card-project" data-b="group">
+                    <a class="image-project" data-b="media" href="https://rmp-investimentos-nine.vercel.app"
+                        target="_blank" rel="noopener">
+                        <img src="./img/project-rmp-investimentos.jpg" alt="Landing page da RMP Investimentos">
+                    </a>
+
+                    <h3 data-b="text">RMP Investimentos</h3>
+
+                    <p data-b="text">Landing page para cliente real do setor de consórcios e investimentos, no ar em
+                        produção.</p>
+
+                    <div class="cta-project" data-b="media">
+                        <a href="https://github.com/DevVHW/rmp-investimentos" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-github"></i>
+                            Código
+                        </a>
+                        <a href="https://rmp-investimentos-nine.vercel.app" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            Site
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card-project" data-b="group">
+                    <a class="image-project" data-b="media" href="https://projeto-hamburgueria-seven.vercel.app"
+                        target="_blank" rel="noopener">
+                        <img src="./img/download.png" alt="Captura de tela do site da Hamburgueria">
+                    </a>
+
+                    <h3 data-b="text">Hamburgueria</h3>
+
+                    <p data-b="text">Site responsivo de hamburgueria com HTML, CSS, JavaScript e Tailwind CSS.</p>
+
+                    <div class="cta-project" data-b="media">
+                        <a href="https://github.com/DevVHW/Projeto-Hamburgueria" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-github"></i>
+                            Código
+                        </a>
+                        <a href="https://projeto-hamburgueria-seven.vercel.app" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            Site
+                        </a>
+                    </div>
+                </article>
             </div>
-
-
         </section>
         <!-- End Projects -->
 
-        <section id="contacts">
-            <div class="contact-icon-content">
-                <h2>Contato 📞</h2>
+        <!-- Contacts -->
+        <section id="contacts" class="secao">
+            <div class="secao-cabecalho">
+                <span class="secao-numero">03</span>
+                <h2 data-b="text">Contato</h2>
             </div>
 
-            <div class="contact-icons-wrapper">
-                <div class="contact-icon-content">
-                    <div class="contact-icon">
-                        <i class="fa-solid fa-map-location-dot"></i>
-                    </div>
-                    <div class="contact-info">
-                        <span>Localização</span>
-                        <p>Joinville SC, Brasil</p>
+            <div class="contatos-grid">
+                <div class="contato-card" data-b="group">
+                    <div class="contato-icone"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <div>
+                        <span class="rotulo" data-b="text">Localização</span>
+                        <p data-b="text">Joinville SC, Brasil</p>
                     </div>
                 </div>
 
-                <div class="contact-icon-content">
-                    <div class="contact-icon">
-                        <i class="fa-solid fa-envelope-open-text"></i>
-                    </div>
-                    <div class="contact-info">
-                        <span>E-mail</span>
-                        <a href="mailto:victhor.philippe9@gmail.com">
-                            victhor.philippe9@gmail.com
-                        </a>
+                <div class="contato-card" data-b="group">
+                    <div class="contato-icone"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <div>
+                        <span class="rotulo" data-b="text">E-mail</span>
+                        <a href="mailto:victhor.philippe9@gmail.com" data-b="text">victhor.philippe9@gmail.com</a>
                     </div>
                 </div>
-
-
-            </div>
-
-
-
-        </section>
-
-        <!-- Footer -->
-        <section id="footer">
-            <div class="container-footer">
-                <h2>Feito com ❤️ por</h2>
-                <h3>Victhor Hugo ©️2026</h3>
             </div>
         </section>
-        <!-- End Footer -->
-        <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+        <!-- End Contacts -->
+    </main>
 
-        <script src="scripts.js"></script>
+    <!-- Footer -->
+    <footer id="footer">
+        <p data-b="text">Feito com ❤️ por <strong>Victhor Hugo</strong> ©️2026</p>
+    </footer>
+    <!-- End Footer -->
 
-    </body>
+    <!-- Barra dos cursores: mostra quem está montando a página e o progresso -->
+    <div class="barra-agentes" role="status" aria-live="polite">
+        <ul class="agentes-pontos" aria-hidden="true"></ul>
+        <span class="agentes-status">preparando…</span>
+        <button class="agentes-botao botao-pular" type="button">pular</button>
+        <button class="agentes-botao botao-refazer" type="button" hidden>refazer</button>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
