@@ -212,8 +212,9 @@ ul {
 .hero-nome {
     font-size: clamp(2.8rem, 7vw, 5.2rem);
     font-weight: 800;
-    line-height: 1.02;
+    line-height: 1.1;
     letter-spacing: -.04em;
+    padding-bottom: .12em; /* espaço para o "g" não ser cortado pelo gradiente */
     background: linear-gradient(120deg, var(--texto) 40%, var(--ciano));
     -webkit-background-clip: text;
     background-clip: text;
